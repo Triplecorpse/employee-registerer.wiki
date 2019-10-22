@@ -1,3 +1,3 @@
 Welcome to the **employee-registerer** wiki!
 
-This project is made for reading ES Marine cards 13 KHz and saving the ID along with date and time to the database. Initially it was made for private use, however, feel free to fork, make PRs and find your own usage. The only thing is you need Rasperry PI card and RFID reader. And yes, as long as it is developed on PC, unit-test that simulate Raspberry are mandatory!
+This project is made for reading EM Marine cards 13 KHz and saving the ID along with date and time to the database. Initially it was made for private use, however, feel free to fork, make PRs and find your own usage. The only thing is you need Rasperry PI card and RFID reader. And yes, as long as it is developed on PC, unit-test that simulate Raspberry are mandatory!
