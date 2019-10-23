@@ -14,34 +14,34 @@ Gives `view.html`
 ----------------
 # XHR Routes
     GET /current-session
-Gives an array of registeres attendees in current session
+Gives an array of registeres students in current session. Returns `Visitor[]`.
 
 
     DELETE /current-session?passid
-Deletes designated `pass ID` from the current session
+Deletes designated `pass ID` from the current session.
 
 
     GET /entry
-Gives a relation table of `pass ID` and `Full Name`
+Gives a relation table of `pass ID` and `Full Name`. Returns `Student[]`.
 
 
     POST /entry
-Creates a new entry in the table
+Creates a new entry in the table. Accepts `body: {...Student}`.
 
 
     DELETE /entry?passid
-Deletes an entry from the table
+Deletes an entry from the table.
 
 
     PUT /entry
-Edits an entry in the table
+Edits an entry in the table. Accepts `body: {...Student}`.
 
 
     GET /period?month&year
-Gives a table of attendees in designated month. `pass ID`, `Full Name` and `Date and Time` should be given
+Gives a table of attendees in designated month. `pass ID`, `Full Name` and `Date and Time` should be given. Returns `Visitor[]`.
 ------------------
 
 
 # Websocket routes
     WS /connect
-Creates a websocket connection for all real-time operations
+Creates a websocket connection for all real-time operations. Message `type:`
