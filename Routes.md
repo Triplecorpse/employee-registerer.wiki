@@ -39,6 +39,7 @@ Edits an entry in the table. Accepts `body: {...Student}`.
 
     GET /period?month&year
 Gives a table of attendees in designated month. `pass ID`, `Full Name` and `Date and Time` should be given. Returns `Visitor[]`.
+
 ------------------
 
 
