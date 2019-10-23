@@ -10,6 +10,9 @@ Gives `add.html`
     GET /view
 Gives `view.html`
 
+    GET /pi
+Gives `PI.html`
+
 
 ----------------
 # XHR Routes
