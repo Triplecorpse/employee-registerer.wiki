@@ -8,7 +8,7 @@ Gives `add.html`
 
 
     GET /view
-Gives `view.html`
+Gives `index.html`
 
     GET /pi
 Gives `PI.html`
