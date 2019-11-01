@@ -1,11 +1,12 @@
 The device should consist of:
 1. Rasperry PI Zero
-2. RFID reader suitable for ES Marine cards 125 KHz (e.g. RDM6300)
-3. Auxiliary LED or LEDs
-4. Button that clicks
-5. Button that holds its position
-6. Beeper
-7. Batteries
+1. RFID reader suitable for ES Marine cards 125 KHz (e.g. RDM6300)
+1. RTC module for RPI (e.g. on DS3231SN)
+1. Auxiliary LED or LEDs
+1. Button that clicks
+1. Button that holds its position
+1. Beeper
+1. Batteries
 
 The button that holds its position should simply connect and disconnect the card from the power supply (batteries).
 
