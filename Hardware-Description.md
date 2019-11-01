@@ -1,6 +1,6 @@
 The device should consist of:
 1. Rasperry PI
-2. RFID reader suitable for ES Marine cards 13 KHz
+2. RFID reader suitable for ES Marine cards 125 KHz
 3. Auxiliary LED or LEDs
 4. Button that clicks
 5. Button that holds its position
